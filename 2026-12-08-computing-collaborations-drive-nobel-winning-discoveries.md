@@ -9,6 +9,7 @@ publish_on:
   - osg
   - path
   - pelican
+  - fabaid
 
 type: news
 
@@ -71,20 +72,10 @@ The center specializes in distributed high-throughput computing, which focuses o
 
 This concept was built through decades of leadership in computer science by [Miron Livny](https://morgridge.org/profile/miron-livny/), director of the CHTC, John P. Morgridge professor of computer science at UW–Madison, and the Morgridge Institute’s chief technology officer. Livny designed the [HTCondor](https://htcondor.org) software that makes distributed high-throughput computing possible.
 
-<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem;">
-<div style="flex: 1 1 250px;">
-<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/nobel-computing-collaborations/miron-livny.jpg' style="max-width: 100%; height: auto; border-radius: 0.25rem; display: block;" alt="A man with gray hair and glasses smiles. He is wearing a plaid cotton shirt and standing in a casual pose.">
-<p>CHTC director Miron Livny designed the HTCondor software that makes distributed high-throughput computing possible. Photo: Sharon VanOrny</p>
-</div>
-<div style="flex: 1 1 250px;">
-<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/nobel-computing-collaborations/bockelman-livny.jpg' style="max-width: 100%; height: auto; border-radius: 0.25rem; display: block;" alt="A man with a beard in a green collared shirt holds a coffee mug and speaks to another man with gray hair and glasses wearing a plaid cotton dress shirt.">
-<p>“We really try to encourage people to do more, to try out crazy ideas, to push the boundaries, to expose computational bottlenecks,” says Brian Bockelman, a Morgridge investigator and part of CHTC leadership. Photo: Sharon VanOrny</p>
-</div>
-<div style="flex: 1 1 250px;">
-<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/nobel-computing-collaborations/icecube-sky.jpg' style="max-width: 100%; height: auto; border-radius: 0.25rem; display: block;" alt="The IceCube structure sits on snow under a dramatic colored sky.">
-<p>UW–Madison Nobel laureate Francis Halzen, who conceived of the NSF IceCube Neutrino Observatory, and his team used CHTC resources to conduct simulations and smaller scale tests to prove the viability of an Antarctic neutrino observatory in the late 1990s. Once IceCube was installed, they expanded their use of high-throughput computing for processing and analyzing the data. Photo: Yuya Maknio</p>
-</div>
-</div>
+<figure>
+<img style="width:100%" src="https://raw.githubusercontent.com/CHTC/Articles/main/images/nobel-computing-collaborations/miron-livny.jpg" alt="A man with gray hair and glasses smiles. He is wearing a plaid cotton shirt and standing in a casual pose."/>
+<figcaption>CHTC director Miron Livny designed the HTCondor software that makes distributed high-throughput computing possible. Photo: Sharon VanOrny</figcaption>
+</figure>
 
 “The CHTC is not simply providing infrastructure, but is serving as a scientific partner,” says [Ian Fisk](https://www.simonsfoundation.org/people/ian-fisk/), chief technology officer of the Simons Foundation and member of Morgridge’s [Science Advisory Board](https://morgridge.org/about/leadership/board/). “The CHTC’s combination of technical expertise, close engagement with researchers, and long-standing experience in distributed computing is especially valuable.”
 
