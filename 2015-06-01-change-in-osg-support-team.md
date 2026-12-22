@@ -28,8 +28,8 @@ card_alt: "Katherine Lato"
 
 ---
 
-<figure class="figure float-end" style="margin-left: 1em">
-  <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/osg-katherine-2014-pic.png" class="figure-img img-fluid rounded" alt="Katherine Lato" width="250px">
+<figure style="float: right; margin: 0 0 1rem 1em;">
+  <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/osg-katherine-2014-pic.png" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Katherine Lato" width="250px">
 </figure>
 
 Katherine Lato (pictured here) has replaced Clementine Jones for the editing and publishing of the newsletter, research highlights and OSG website. Katherine has a MS in computer science and worked for many years in telecommunications. She joined Fermilab in March of 2014 to work on a variety of writing projects. Her interests include writing and editing fiction, and volunteering as vice-president of communications for the nonprofit [Partners Bridging the Digital Divide.](http://pbdd.org/) She is happy to be contacted by anyone about OSG and attends the weekly area coordinators meeting to keep up to date.

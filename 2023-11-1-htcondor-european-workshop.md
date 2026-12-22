@@ -24,9 +24,9 @@ excerpt: The ninth 2023 HTCondor European Workshop occurred in Orsay, France, Se
 *The workshop highlights research organizations’ success with the HTCondor Software Suite (HTCSS), challenges, and possible 
 solutions. Planning for 2024’s workshop is already underway.*
 
-<figure class="figure float-end" style="margin-left: 1em">
-  <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/groupphoto.png' height="375" width="600" class="figure-img img-fluid rounded" alt="Group photo of those involved with the 2023 HTCondor European Workshop">
-  <figcaption class="figure-caption">Group photo of those involved with the 2023 HTCondor European Workshop<br/></figcaption>
+<figure style="float: right; margin: 0 0 1rem 1em;">
+  <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/groupphoto.png' height="375" width="600" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Group photo of those involved with the 2023 HTCondor European Workshop">
+  <figcaption style="font-size: 0.875em; color: #6c757d;">Group photo of those involved with the 2023 HTCondor European Workshop<br/></figcaption>
 </figure>
 
 The ninth [2023 HTCondor European Workshop](https://indico.cern.ch/event/1274213/) took place September 19–22 

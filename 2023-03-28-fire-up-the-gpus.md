@@ -25,8 +25,8 @@ banner_src: "https://raw.githubusercontent.com/CHTC/Articles/main/images/core-co
 banner_alt: Emile with RAM in Data Center
 ---
 
-<figure class="pb-4">
-  <img class="w-100" src="https://raw.githubusercontent.com/CHTC/Articles/main/images/core-comp-gpu.jpeg" alt="Emile with RAM in Data Center"/>
+<figure style="padding-bottom: 1.5rem;">
+  <img style="width: 100%;" src="https://raw.githubusercontent.com/CHTC/Articles/main/images/core-comp-gpu.jpeg" alt="Emile with RAM in Data Center"/>
 </figure>
 
 A form of computing machinery that was once the province of hardcore video gamers — the graphic processing unit, or GPU — has recently taken the world of scientific research by storm.

@@ -24,7 +24,7 @@ Where to find freely available GPU and CPU computing resources for research on d
 The Joshi Lab is investigating how the normal balance inside cells starts to break down during aging in neurodegenerative diseases. Their research uses biophysical, biochemical, and machine learning approaches to explore fundamental mechanisms in cellular and organismal biology, focusing on the unpredictable nature of protein misfolding in aging.
 
 <figure style="float: left; margin: 0 1rem 1rem 0;">
-<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/protein-design/standing.jpg' height="400" width="300" class="figure-img img-fluid rounded" alt="Erik smiling">
+<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/protein-design/standing.jpg' height="400" width="300" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Erik smiling">
 <figcaption style="width:300px">
 Pictured: Mukul Sherekar with protein structure in the Joshi Lab.
 Credits: Mukul Sherekar
@@ -36,7 +36,7 @@ Working in Joshi’s Lab, Mukul Sherekar uses publicly available ML algorithms a
 After reading UW-Madison graduate and current [Morgridge Institute for Research](https://morgridge.org/) ML scientist [Sam Gelman’s](https://samgelman.com/#about) publication on [his research](https://www.biorxiv.org/content/10.1101/2024.03.15.585128v3.full) using publicly available [OSG resources](https://osg-htc.org/), Sherekar realized the OSPool would be a good fit for his own work. The OSPool, freely available  to researchers associated with a US institution, provides a much larger GPU infrastructure. Sherekar noted that “For those reasons, I think OSPool perfectly suits people who are in academia and who cannot get access to hardware resources easily.” Sherekar reached out to Gelman, who pointed him in the direction of the [Center for High Throughput Computing](https://chtc.cs.wisc.edu/) at UW-Madison, a partner with the [PATh](https://path-cc.io/) project that provides the services in support of the OSPool.
 
 <figure style="float: right; margin: 0 1rem 0 1rem;">
- <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/protein-design/visual.jpg' height="210" width="400" class="figure-img img-fluid rounded" alt="Erik in the wet lab">
+ <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/protein-design/visual.jpg' height="210" width="400" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Erik in the wet lab">
 <figcaption style="width:400px">
 Integrative Analysis of Metabolite-Protein Conformational Landscapes. Credits: Joshi Lab
 </figcaption>

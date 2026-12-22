@@ -35,8 +35,8 @@ type: user
 **Ariana Negreiro, Ph.D, in the [UW-Madison Digital Livestock Lab](https://dorealab.cals.wisc.edu), discusses her work using images of cows to develop a machine learning application to monitor their health.**
 
 <figure style="float: left; margin: 0 1rem 1rem 0;">
-    <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/ml-in-dairy-farming.jpg' height="420" width="300" class="figure-img img-fluid rounded" alt="Pictured: Ariana Negreiro credits: Ariana Negreiro">
-    <figcaption class="figure-caption">Pictured: Ariana Negreiro credits: Ariana Negreiro</figcaption>
+    <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/ml-in-dairy-farming.jpg' height="420" width="300" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Pictured: Ariana Negreiro credits: Ariana Negreiro">
+    <figcaption style="font-size: 0.875em; color: #6c757d;">Pictured: Ariana Negreiro credits: Ariana Negreiro</figcaption>
 </figure>
 
 The goals for Ariana Negreiro’s work were clear: healthier dairy cows with an improved quality of life. Working under the direction of her lab director [Dr. Joao Dorea](https://andysci.wisc.edu/directory/joao-ricardo-reboucas-dorea/), Negreiro’s research utilizes machine learning and deep learning models to develop tools for dairy cattle management. She used an on-site processing system to produce top down, infrared and depth images of the cows, which are then processed and used to monitor the heifers’ health and milk production potential. One strong advantage of the computer vision approach is that it eliminates the need to manually weigh and monitor cattle, which is stressful for the cows and time consuming for the farmers.

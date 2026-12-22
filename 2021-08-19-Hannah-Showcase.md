@@ -24,7 +24,7 @@ type: news
 
 <figure>
   <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/Hannah-Showcase.jpg" alt="Brain Model"/>
-  <figcaption class="figure-caption">Image by Robina Weermeijer on Unsplash<br/></figcaption>
+  <figcaption style="font-size: 0.875em; color: #6c757d;">Image by Robina Weermeijer on Unsplash<br/></figcaption>
 </figure>
 
 

@@ -30,8 +30,8 @@ banner_alt: Quantum AI Logo. Image from Quantum AI Product Manager Catherine Vol
   ***Google's launch of a Quantum Virtual Machine emulates the experience and results of programming one of Google's quantum computers, managed by an HTCondor system running in Google Cloud.***
 
   <figure>
-  <img class="w-100" src="https://raw.githubusercontent.com/CHTC/Articles/main/images/google-qvm.jpg" alt="Quantum AI Logo. Image from Quantum AI Product Manager Catherine Vollgraff Heidweiller’s research blog post."/>
-  <figcaption class="figure-caption">Quantum AI Logo. Image from Quantum AI Product Manager Catherine Vollgraff Heidweiller’s research blog post.<br/></figcaption>
+  <img style="width: 100%;" src="https://raw.githubusercontent.com/CHTC/Articles/main/images/google-qvm.jpg" alt="Quantum AI Logo. Image from Quantum AI Product Manager Catherine Vollgraff Heidweiller’s research blog post."/>
+  <figcaption style="font-size: 0.875em; color: #6c757d;">Quantum AI Logo. Image from Quantum AI Product Manager Catherine Vollgraff Heidweiller’s research blog post.<br/></figcaption>
 </figure>
 
   The CEO of Google and Alphabet, Sudar Pichai, tweeted out some thrilling news:

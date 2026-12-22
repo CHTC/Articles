@@ -22,9 +22,9 @@ type: news
 ***Collaborating with CHTC research computing facilitation staff, UW-Madison researcher Gaylen Fronk is using HTC to improve cigarette cessation treatments by accounting for the complex differences among patients.***
 
 
-<figure class="figure float-end" style="margin-left: 1em">
-  <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/Gaylen-Fronk-square.jpg" class="figure-img img-fluid rounded" alt="Gaylen Fronk" width="250px">
-  <figcaption class="figure-caption">Gaylen Fronk. Image credit: <a href="https://arc.psych.wisc.edu/">UW ARC</a>.<br/></figcaption>
+<figure style="float: right; margin: 0 0 1rem 1em;">
+  <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/Gaylen-Fronk-square.jpg" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Gaylen Fronk" width="250px">
+  <figcaption style="font-size: 0.875em; color: #6c757d;">Gaylen Fronk. Image credit: <a href="https://arc.psych.wisc.edu/">UW ARC</a>.<br/></figcaption>
 </figure> 
 
 
@@ -38,9 +38,9 @@ Embarking on this project in August of 2019, Fronk began by reaching out to the 
 
 “I am never going to be a computer scientist,” explains Fronk. “I’m doing my best and I’m learning, but that’s not what my focus is and that’s never going to be my area of expertise. I think it's really wonderful to be able to lean on people for whom that is their area of expertise, and have those collaborative relationships.” This type of collaboration among computing experts and researchers will be vital as computational advances continue to spread throughout the social sciences. Computing staff like CHTC’s research computing facilitators help researchers to transform, expand, and accelerate their work; and specialized researchers like Fronk provide their domain expertise to ensure these computational methods are incorporated in ways that preserve the conceptual and theoretical basis of their discipline. 
 
-<figure class="figure float-end" style="margin-left: 1em">
-  <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/christina-koch-square.jpg" class="figure-img img-fluid rounded" alt="Christina Koch" width="250px">
-  <figcaption class="figure-caption">Christina Koch.<br/></figcaption>
+<figure style="float: right; margin: 0 0 1rem 1em;">
+  <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/christina-koch-square.jpg" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Christina Koch" width="250px">
+  <figcaption style="font-size: 0.875em; color: #6c757d;">Christina Koch.<br/></figcaption>
 </figure> 
 
 CHTC research computing facilitator [Christina Koch](https://wid.wisc.edu/people/christina-koch/) has worked closely with Fronk since the beginning of her project, and elaborates on the benefits arising from this synergistic relationship: “Instead of every research group on campus needing to have their own in-house large-scale computing expert, they can meet with our facilitation team and we provide them with the information they need to expand their research computing vision and apply it to their work. But we also learn a lot ourselves from the wide variety of researchers we consult with. Since our experience isn't siloed to a particular research domain, we take lessons learned from one group and share them with another group, where normally those groups would never have thought to connect with each other.”

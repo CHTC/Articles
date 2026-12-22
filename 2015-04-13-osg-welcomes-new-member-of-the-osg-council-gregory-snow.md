@@ -28,8 +28,8 @@ card_alt: "Gregory Snow"
 
 ---
 
-<figure class="figure float-end" style="margin-left: 1em">
-  <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/osg-snow_photo_2013_small.jpg" class="figure-img img-fluid rounded" alt="Gregory Snow" width="150px">
+<figure style="float: right; margin: 0 0 1rem 1em;">
+  <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/osg-snow_photo_2013_small.jpg" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Gregory Snow" width="150px">
 </figure>
 
 Gregory Snow founded the experimental high-energy physics group at the University of Nebraska-Lincoln (UNL) in 1993. The group has played leading roles in the DZero experiment at Fermilab’s Tevatron, the CMS experiment at CERN’s Large Hadron Collider and at the Pierre Auger Observatory in Argentina.

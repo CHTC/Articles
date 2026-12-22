@@ -27,7 +27,7 @@ banner_alt: Image of Todd T taking a selfie with a tropical beach in the backgro
 ---
 
 <figure>
-  <img class="w-100" src="https://raw.githubusercontent.com/CHTC/Articles/main/images/todd-t-article-0.jpg" alt="Image of Todd T taking a selfie with a tropical beach in the background."/>
+  <img style="width: 100%;" src="https://raw.githubusercontent.com/CHTC/Articles/main/images/todd-t-article-0.jpg" alt="Image of Todd T taking a selfie with a tropical beach in the background."/>
 </figure>
 
 ## As the technical lead of the CHTC, how did you get started?
@@ -35,8 +35,8 @@ banner_alt: Image of Todd T taking a selfie with a tropical beach in the backgro
 Long ago, I came to UW-Madison to major in computer sciences and upon graduation, accepted a job as the Unix systems
 administrator in the Computer Aided EngineeringCenter in the College of Engineering.
 
-<figure class="figure float-md-end" style="margin-left: 1em;">
-  <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/todd-t-article-1.png' class="figure-img img-fluid rounded" alt="Retro photograph of Todd sitting in front of a computer with a mullet hairstyle.">
+<figure style="float: right; margin: 0 0 1rem 1em;">
+  <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/todd-t-article-1.png' style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Retro photograph of Todd sitting in front of a computer with a mullet hairstyle.">
 </figure>
 
 While there, I was introduced to [HTCondor](https://htcondor.com/) –which went by the name of Condor at that time– and created and managed an
@@ -135,7 +135,7 @@ but only so many hours in a day and only so much staff effort available. Figurin
 the largest impact is probably the biggest challenge.
 
 <figure>
-  <img class="w-100" src="https://raw.githubusercontent.com/CHTC/Articles/main/images/todd-t-article-2.jpg" alt="Image of Todd T cycling through a cinematic countryside road."/>
+  <img style="width: 100%;" src="https://raw.githubusercontent.com/CHTC/Articles/main/images/todd-t-article-2.jpg" alt="Image of Todd T cycling through a cinematic countryside road."/>
 </figure>
 
 ## How do you like to spend your free time?
@@ -149,8 +149,8 @@ years and I'm also a novice guitar player. My favorite band is The Clash.
 
 ## What are some of your favorite books? What books have influenced your work?
 
-<figure class="figure float-md-end" style="margin-left: 1em;">
-  <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/todd-t-article-6.jpg' class="figure-img img-fluid rounded" alt="Image of todd holding up a pint of beer and smiling.">
+<figure style="float: right; margin: 0 0 1rem 1em;">
+  <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/todd-t-article-6.jpg' style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Image of todd holding up a pint of beer and smiling.">
 </figure>
 
 I’m actually one of the founding members of Jordan's Big 10 Pub Book Club – the Big Ten Pub is the closest pub to the

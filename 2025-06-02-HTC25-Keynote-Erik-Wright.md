@@ -16,7 +16,7 @@ canonical_url: https://osg-htc.org/news/2025/06/02/HTC25-Keynote-Erik-Wright/
 ---
 
 <figure style="float: right; margin: 0 1rem 0 1rem; width: 350px;">
- <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/ErikWrightHTC25.png' height="500" class="figure-img img-fluid rounded" alt="Wright presenting HTC25 Keynote">
+ <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/ErikWrightHTC25.png' height="500" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Wright presenting HTC25 Keynote">
  <figcaption>Erik Wright Presenting His Keynote Presentation at Througput Computing Week 2025.</figcaption>
 </figure>
 

@@ -22,14 +22,14 @@ excerpt: Showcasing both technical advances and real-world applications of HTCon
 
 *Showcasing both technical advances and real-world applications of HTCondor, the [2025 HTCondor European Workshop](https://indico.cern.ch/event/1459943/page/38612-workshop-chairs-and-organising-committee) was held at the [Institute of Physics of the Czech Academy of Sciences](https://www.fzu.cz/en/home) (FZU) in Prague from September 16-19.*
 
-<div class="row justify-content-center">
-<div class="col-12 col-md-6">
-<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/european-condor-2025/image2.jpg' class="figure-img img-fluid rounded" alt="Pratham">
+<div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;">
+<div style="flex: 1 1 300px;">
+<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/european-condor-2025/image2.jpg' style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Pratham">
 </div>
-<div class="col-12 col-md-6">
-<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/european-condor-2025/image1.jpg' class="figure-img img-fluid rounded" alt="Fellows">
+<div style="flex: 1 1 300px;">
+<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/european-condor-2025/image1.jpg' style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Fellows">
 </div>
-<div class="col">
+<div style="width: 100%;">
 <p>Group Photo of Workshop Attendees, Pictured: The Institute of Physics of the Czech Academy of Sciences (FZU), Credits: Greg Thain</p>
 </div>
 </div>
@@ -41,7 +41,7 @@ This year's workshop was held in Prague at the Institute of Physics of the Czech
 With the upcoming scheduled shutdown of the [Large Hadron Collider](https://home.cern/science/accelerators/large-hadron-collider), the world’s largest and most powerful particle accelerator managed by [the European Organization for Nuclear Research](https://home.cern/) (CERN) and stored, distributed and analyzed by the [Worldwide LHC Computing Grid](https://wlcg.web.cern.ch/) (WLCG), much of the workshop centered around preparations for the increased amount of data that will come as a result. The WLCG distributes almost 200 petabytes of data a year from the LHC in need of computing to compute tiers in different nations, like the US, UK, France, and Italy, who help process and compute. A majority of participants of the European HTCondor Workshops are involved in running compute tiers for the WLCG, making the operations of the LHC and WLCG a prime focus for attendees. Graphics Processing Unit (GPU’s) usage was also a focal point.
 
 <figure style="float: left; margin: 0 1rem 1rem 0;">
-<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/european-condor-2025/image4.png' height="350" width="200" class="figure-img img-fluid rounded" alt="Erik smiling">
+<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/european-condor-2025/image4.png' height="350" width="200" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Erik smiling">
 <figcaption style="width:200px">Pictured: HTCondor Technical Lead Todd Tanenbaum leading a Workshop, credits: Todd Tannenbaum</figcaption>
 </figure>
 
@@ -52,7 +52,7 @@ The CHTC joined colleagues from 10 countries, representing a range of organizati
 [Dr. Chris Brew](https://www.ppd.stfc.ac.uk/Pages/Chris-Brew.aspx), particle physicist and grid computing expert at UK Research and Innovation and Organizing Committee Chair, noted that the event is structured to create an environment of community building among HTCondor users and to increase interactions between users and developers. Brew and other organizers have gradually been implementing more “structured open discussion sections,” like the Share your Toolbox Session, to encourage people to stand up and discuss their experience as users. “People enjoy them and lots of people talk and show what they’ve got,” said Brew. The social aspect of the week remained a focus for organizers this year. Brew noted that “Giving people time outside the scheduled sessions just to get together and talk to each other without doing it as a session, it’s very important.” Fairly long breaks are structured into the event which gives attendees time outside of formally scheduled sessions to network in a more casual setting. These coffee breaks are key in building a stronger connection between participants and developers according to Brew: “It's a lot easier to ask for help from somebody if you’ve had a coffee with them, you’ve chatted to them.”   
 
 <figure style="float: left; margin: 0 1rem 1rem 0;">
-<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/european-condor-2025/image3.png' height="200" width="350" class="figure-img img-fluid rounded" alt="Erik smiling">
+<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/european-condor-2025/image3.png' height="200" width="350" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Erik smiling">
 <figcaption style="width:350px">CHTC Staff lead an HTCondor Office hour session, credits: Greg Thain</figcaption>
 </figure>
 

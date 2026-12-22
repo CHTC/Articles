@@ -29,9 +29,9 @@ card_alt: Christina Koch stands with NIAID students attending the OSG user schoo
 ---
 
 
-<figure class="pt-2">
+<figure style="padding-top: 0.5rem;">
   <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/christina-koch-chtc-featured.webp" alt="CHTC's Christina Koch served as one of the facilitators for OSG School 2022."/>
-  <figcaption class="figure-caption">CHTC's Christina Koch served as one of the facilitators for OSG School 2022.</figcaption>
+  <figcaption style="font-size: 0.875em; color: #6c757d;">CHTC's Christina Koch served as one of the facilitators for OSG School 2022.</figcaption>
 </figure>
 
 This past July, the [OSG User School 2022](https://osg-htc.org/user-school-2022/) welcomed students from across the globe to learn how to use high-throughput computing (HTC) in their scientific research.
@@ -46,9 +46,9 @@ HTC makes it easier for researchers with data-intensive or computationally heavy
 
 HTC uses parallel computing; so, when a researcher has a large data set they want to analyze, OSG high throughput computing services allow them to submit jobs in parallel and produce results more quickly.
 
-<figure class="pt-2">
+<figure style="padding-top: 0.5rem;">
   <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/NIAID_students.jpeg" alt="The five ACE students with OSG’s Research Computing Facilitators. From left to right: Christina Koch, Mike Nsubuga, Aoua Coulibaly, Modibo Goita, Sitapha Coulibaly, Rachel Lombardi, Kangaye Amadou Diallo."/>
-  <figcaption class="figure-caption">The five ACE students with OSG’s Research Computing Facilitators. From left to right: Christina Koch, Mike Nsubuga, Aoua Coulibaly, Modibo Goita, Sitapha Coulibaly, Rachel Lombardi, Kangaye Amadou Diallo.</figcaption>
+  <figcaption style="font-size: 0.875em; color: #6c757d;">The five ACE students with OSG’s Research Computing Facilitators. From left to right: Christina Koch, Mike Nsubuga, Aoua Coulibaly, Modibo Goita, Sitapha Coulibaly, Rachel Lombardi, Kangaye Amadou Diallo.</figcaption>
 </figure>
 
 
@@ -69,11 +69,11 @@ Also continuing training was Modibo Goita, an MS student in Bioinformatics with 
 In genomics, the challenge is that the data size is often immense. Goita learned that with the help of OSG high throughput computing services, he could explore the possibility of scaling up and going beyond the limitations that a single computer cluster could provide.
 
 <figure>
-  <blockquote class="blockquote">
+  <blockquote style="margin: 0 0 1rem; font-size: 1.25rem;">
     <p>"It’s just a process of understanding what someone is trying to solve, what challenges they are facing, how they want to be helped—and trying to fit that into the OSG and seeing what it has to offer and what it can’t."</p>
   </blockquote>
-  <figcaption class="blockquote-footer">
-    Mike Nsubuga, OSG User School attendee from Makerere University in Uganda
+  <figcaption style="font-size: 0.875em; color: #6c757d;">
+    — Mike Nsubuga, OSG User School attendee from Makerere University in Uganda
   </figcaption>
 </figure>
 

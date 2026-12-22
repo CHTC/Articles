@@ -28,9 +28,9 @@ type: news
 
 ---
 
-<figure class="pt-2">
+<figure style="padding-top: 0.5rem;">
   <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/User_School_Collage.jpg" alt="Photo Collage of the User School"/>
-  <figcaption class="figure-caption">Image highlights of the OSG User School provided by Jeff Peterson</figcaption>
+  <figcaption style="font-size: 0.875em; color: #6c757d;">Image highlights of the OSG User School provided by Jeff Peterson</figcaption>
 </figure>
 
 Thank you to all those who attended the OSG User School 2022. Throughout the week, students
@@ -40,8 +40,8 @@ discussions, and hands-on activities.
 All materials and lesson plans can be found on the
 [School's website](https://osg-htc.org/user-school-2022/materials/).
 
-<div class="card mt-4">
-    <div class="card-body">
+<div style="border: 1px solid rgba(0, 0, 0, 0.125); border-radius: 0.25rem; margin-top: 1.5rem;">
+    <div style="padding: 1rem;">
         <h4>Thinking about applying next year?</h4>
         <hr>    
         We will begin taking applications near the beginning of 2023, 
