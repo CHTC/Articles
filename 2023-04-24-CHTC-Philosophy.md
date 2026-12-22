@@ -31,8 +31,8 @@ banner_alt: Image of a server room by Elias from Pixabay.
   ***HTCondor Core Developer Greg Thain spoke to UW faculty and researchers about research computing and the missions and goals of the Center for High Throughput Computing (CHTC).***
 
 <figure>
-  <img class="w-100" src="https://raw.githubusercontent.com/CHTC/Articles/main/images/chtc-philosophy-server.jpg" alt="Image of a server room by Elias from Pixabay."/>
-  <figcaption class="figure-caption">Image of a server room by Elias from Pixabay.<br/></figcaption>
+  <img style="width: 100%;" src="https://raw.githubusercontent.com/CHTC/Articles/main/images/chtc-philosophy-server.jpg" alt="Image of a server room by Elias from Pixabay."/>
+  <figcaption style="font-size: 0.875em; color: #6c757d;">Image of a server room by Elias from Pixabay.<br/></figcaption>
 </figure>
 
 [The Center for High Throughput Computing](https://chtc.cs.wisc.edu/) (CHTC)  is proud to be home to a breadth of research on campus, with over 300 projects and 20 million core hours used by departments on the University of Wisconsin-Madison campus, ranging from the College of Agriculture and Life Sciences (CALS) to the School of Education, School of Pharmacy, and many more. “The CHTC is known best for being a place to run lots of fast jobs for free, to which we hope to continue democratizing computing across the campus,” Greg Thain began in his talks to UW-Madison researchers and staff on March 9 and 17, organized by UW-Madison Chief Technology Officer Todd Shechter.
@@ -51,9 +51,9 @@ Both researchers and research providers may have constraints; the goal then of H
 
 The implicit assumption is that all work can be divided into smaller, mostly independent jobs. In this way, “the goal is to optimize the time to finish running these jobs instead of the time to run a single one; to do this, we want to break up the jobs as much as possible so they can run in parallel,” Thain explained. The implication of this is there are a lot of different jobs, and how difficult it is to break them up varies. 
 
-  <figure class="figure float-end" style="margin-left: 1em; width: 250px;">
-  <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/chtc-facilitation.jpeg' class="figure-img img-fluid rounded" alt="Research Computing Facilitator Christina Koch with a researcher." width="250px">
-  <figcaption class="figure-caption">Research Computing Facilitator Christina Koch with a researcher.<br/></figcaption>
+  <figure style="float: right; margin: 0 0 1rem 1em; width: 250px;">
+  <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/chtc-facilitation.jpeg' style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Research Computing Facilitator Christina Koch with a researcher." width="250px">
+  <figcaption style="font-size: 0.875em; color: #6c757d;">Research Computing Facilitator Christina Koch with a researcher.<br/></figcaption>
 </figure>
 
 To mitigate this, [research computing facilitators](https://chtc.cs.wisc.edu/CHTC-Facilitation.html) (RCFs) work with users and researchers to overcome their specific problems. RCFs are different from a traditional “help desk;” their role is to interface with graduate students, PIs, and other researchers and guide them to find the best-fit solution for their projects. RCFs must have a broad understanding of the basic sciences to communicate with the researchers, understand their work, and give them useful and reasonable recommendations and other technological approaches.  
@@ -64,7 +64,7 @@ As the CHTC is our on-campus laboratory for experimenting with distributing comp
 
   <figure>
   <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/chtc-map.jpg" alt="Institutions using OSPool resources."/>
-  <figcaption class="figure-caption">Institutions using OSPool resources.<br/></figcaption>
+  <figcaption style="font-size: 0.875em; color: #6c757d;">Institutions using OSPool resources.<br/></figcaption>
 </figure>
 
 The OSG and subsequent OSPool provide computing access on a national level in the same way that someone can access an available machine locally. For example, if the machines on campus are unavailable or all being used, users can access machines in the greater OSG Consortium. “But at the end of the day, all this computing, storage and networking research is in service to the needs of people who rely on high throughput computing to accomplish their research,” Thain maintains. “We hope the OSPool will be an accelerator for a broad swath of researchers in all kinds of disciplines, from all over the United States.”

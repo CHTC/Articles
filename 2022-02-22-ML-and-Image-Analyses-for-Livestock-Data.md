@@ -19,9 +19,9 @@ publish_on:
 type: news
 --- 
 
-<iframe class="pb-3" width="100%" height="400px" src="https://www.youtube-nocookie.com/embed/1VfK1lkcGbk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe style="padding-bottom: 1rem;" width="100%" height="400px" src="https://www.youtube-nocookie.com/embed/1VfK1lkcGbk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-{: .text-center }
+{: style="text-align: center;" }
 _The vision of the Digital Livestock Lab is to create state-of-the-art
 computer vision systems and the largest public database for livestock._
 

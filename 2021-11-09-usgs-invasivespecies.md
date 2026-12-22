@@ -24,7 +24,7 @@ type: news
 
 <figure>
   <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/USGS-collage.jpg" alt="Satellite image collage graphic"/>
-  <figcaption class="figure-caption">From left to right: Mississippi River Delta, Colorado Rocky Mountains, Kansas’s Milford Lake. Images by <a href="https://unsplash.com/@usgs">USGS on Unsplash.</a><br/></figcaption>
+  <figcaption style="font-size: 0.875em; color: #6c757d;">From left to right: Mississippi River Delta, Colorado Rocky Mountains, Kansas’s Milford Lake. Images by <a href="https://unsplash.com/@usgs">USGS on Unsplash.</a><br/></figcaption>
 </figure>
 
 Benjamin Franklin famously advised that an ounce of prevention is worth a pound of cure, and researcher [Richard Erickson](https://www.usgs.gov/staff-profiles/richard-erickson?qt-staff_profile_science_products=0#qt-staff_profile_science_products) has taken this advice to heart in his mission to protect our lakes and wildlife from invasive species. As a research ecologist at the United States Geological Survey’s (USGS) Upper Midwest Environmental Sciences Center, Erickson uses computation to identify invasive species before they pose a threat to U.S. ecosystems. 

@@ -27,7 +27,7 @@ banner_alt: Conference Room
 ---
 
 <figure>
-  <img class="w-100" src="https://raw.githubusercontent.com/CHTC/Articles/main/images/research-computing-partnership.jpeg" alt="Conference Room"/>
+  <img style="width: 100%;" src="https://raw.githubusercontent.com/CHTC/Articles/main/images/research-computing-partnership.jpeg" alt="Conference Room"/>
 </figure>
 
 Biology and big data are now completely inseparable.

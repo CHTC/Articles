@@ -27,9 +27,9 @@ card_alt: "Wisconsin Institutes for Discovery"
 
 ---
 
-<figure class="figure float-end" style="margin-left: 1em; width: 350px;">
-  <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/osg-Wisconsin_Institutes_for_Discovery.jpg" class="figure-img img-fluid rounded" alt="Wisconsin Institutes for Discovery" width="350px">
-  <figcaption class="figure-caption">Wisconsin Institutes for Discovery — Photo courtesy of Wikimedia Commons<br/></figcaption>
+<figure style="float: right; margin: 0 0 1rem 1em; width: 350px;">
+  <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/osg-Wisconsin_Institutes_for_Discovery.jpg" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Wisconsin Institutes for Discovery" width="350px">
+  <figcaption style="font-size: 0.875em; color: #6c757d;">Wisconsin Institutes for Discovery — Photo courtesy of Wikimedia Commons<br/></figcaption>
 </figure>
 
 It is a tradition by now. In May, the OSG executive team and area coordinators meet in Madison, WI, to take stock of the program to date and, most importantly, discuss the vision and plans for the upcoming year.

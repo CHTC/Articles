@@ -21,7 +21,7 @@ The [Partnership to Advance Throughput Computing (PATh) project](https://path-cc
 
 
 
-<div class="p-2 mb-4 border rounded border-primary" markdown="1">
+<div style="padding: 0.5rem; margin-bottom: 1.5rem; border: 1px solid #0d6efd; border-radius: 0.25rem;" markdown="1">
 <h4 style="font-size: 1em; margin: 0; margin-bottom: .1em;">PATh Services for AI</h4>
 
 <p style="font-size: 0.8em; margin-bottom: .1em;">PATh services are designed to address throughput-oriented workloads that consist of ensembles of jobs (such as hyperparameter optimization workloads). The ensembles are managed by a network of <a href="https://osg-htc.org/services/access-point" style="font-size: 0.8em;">Access Points</a> and can connect to capacity at</p>
@@ -41,7 +41,7 @@ The [Partnership to Advance Throughput Computing (PATh) project](https://path-cc
 
 <p style="font-size: 0.8em; margin-bottom: .1em;"><strong>Note:</strong> Individual jobs can use up to all the GPUs available on a single machine.</p>
 
-<h4 style="font-size: 1em; margin: 0;" class="my-2">Access NAIRR Resources via PATh</h4>
+<h4 style="font-size: 1em; margin: 0.5rem 0;">Access NAIRR Resources via PATh</h4>
 
 <p style="font-size: 0.8em; margin-bottom: .1em;">To access NAIRR resources on PATh, AI researchers first need to acquire a NAIRR allocation. PATh can assist researchers preparing a NAIRR allocation proposal and are encouraged to talk to the PATh team at <a href="mailto:nairr@path-cc.io">nairr@path-cc.io</a>.</p>
 
@@ -62,7 +62,7 @@ The week of February 17, 2025 was the inaugural NAIRR Pilot meeting in Arlington
 
 As a NAIRR service provider, PATh addresses researcher needs by providing a range of services needed to access, run, and test AI-related infrastructure. PATh services include a dedicated facilitation support team, services that make data distribution easier, and dedicatedaccess to GPU computing capacity. PATh furthers NAIRR's purposes of spurring innovation, developing workforce talent, improving capacity, and advancing safe, secure, and trustworthy AI in research and society.
 
-<img class="img-fluid" src="https://raw.githubusercontent.com/CHTC/Articles/main/images/nairr.png" alt="Image with text: NAIRR Pilot: National Artificial Intelligence Research Resource pilot" />
+<img style="max-width: 100%; height: auto;" src="https://raw.githubusercontent.com/CHTC/Articles/main/images/nairr.png" alt="Image with text: NAIRR Pilot: National Artificial Intelligence Research Resource pilot" />
 
 ## What is NAAIR?
 

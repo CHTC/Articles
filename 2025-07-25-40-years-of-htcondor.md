@@ -15,7 +15,7 @@ canonical_url: https://morgridge.org/story/htcondor-celebrates-40-years-powered-
 ---
 
 <figure style="float: right; margin: 0 1rem 0 1rem; width: 350px;">
- <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/htc25-featured.jpg' height="500" class="figure-img img-fluid rounded" alt="Miron Livny, lead investigator of research computing at the Morgridge Institute and director of the Center for High-Throughput Computing, networks at the HTC25 conference. (Photo credit: Jeff Peterson)" >
+ <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/htc25-featured.jpg' height="500" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Miron Livny, lead investigator of research computing at the Morgridge Institute and director of the Center for High-Throughput Computing, networks at the HTC25 conference. (Photo credit: Jeff Peterson)" >
  <figcaption>Miron Livny, lead investigator of research computing at the Morgridge Institute and director of the Center for High-Throughput Computing, networks at the HTC25 conference. (Photo credit: Jeff Peterson)</figcaption>
 </figure>
 

@@ -28,8 +28,8 @@ card_alt: Research Computing Facilitators Christina Koch (left) and Rachel Lomba
   ***After adding Research Computing Facilitators in 2013-2014, CHTC has expanded its reach to support researchers in all disciplines interested in using large-scale computing to support their research through the shared computing capacity offered by the CHTC.***
 
   <figure>
-  <img class="w-100" src="https://raw.githubusercontent.com/CHTC/Articles/main/images/Facilitation-cover.jpeg" alt="Research Computing Facilitator Christina Koch with a researcher."/>
-  <figcaption class="figure-caption">Research Computing Facilitators Christina Koch (left) and Rachel Lombardi (right).<br/></figcaption>
+  <img style="width: 100%;" src="https://raw.githubusercontent.com/CHTC/Articles/main/images/Facilitation-cover.jpeg" alt="Research Computing Facilitator Christina Koch with a researcher."/>
+  <figcaption style="font-size: 0.875em; color: #6c757d;">Research Computing Facilitators Christina Koch (left) and Rachel Lombardi (right).<br/></figcaption>
 </figure>
 
   As the core research computing center at the University of Wisconsin-Madison and the leading high throughput computing (HTC) force nationally, the Center for High Throughput Computing (CHTC), formed in 2014, has always had one simple goal: to help researchers in all fields use HTC to advance their work.

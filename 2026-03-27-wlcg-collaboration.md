@@ -34,8 +34,8 @@ to groundbreaking scientific advancements, like confirming the existence of
 the Higgs-Boson Particle?   
 
 <figure style="float: left; margin: 0 1rem 1rem 0;">
-<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/wlcg-collaboration/tunnel.jpg' height="300" width="450" class="figure-img img-fluid rounded" alt="Erik smiling">
-<figcaption class="figure-caption">View of the LHC tunnel, credits: Maximilien Brice/CERN  </figcaption>
+<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/wlcg-collaboration/tunnel.jpg' height="300" width="450" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Erik smiling">
+<figcaption style="font-size: 0.875em; color: #6c757d;">View of the LHC tunnel, credits: Maximilien Brice/CERN  </figcaption>
 </figure>
 
 Turning collision data into scientific discovery requires collaboration between the [Partnership to Advance Throughput Computing (PATh),](https://path-cc.io/) 
@@ -80,7 +80,7 @@ completed over 500 million jobs using over 3.3 billion CPU hours and over 46 tho
 GPU hours,  and transferred over 24 million GB of data using HTCondor.
 
 <figure style="float: right; margin: 0 1rem 0 1rem;">
- <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/wlcg-collaboration/compute-grid.jpg' height="220" width="400" class="figure-img img-fluid rounded" alt="Erik in the wet lab">
+ <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/wlcg-collaboration/compute-grid.jpg' height="220" width="400" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Erik in the wet lab">
  <figcaption>The Computing Grid of the CMS Experiment, credits: CERN</figcaption>
 </figure>
 

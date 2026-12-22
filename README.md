@@ -230,7 +230,7 @@ Example: https://chtc.cs.wisc.edu/unravelling-antibiotic-resistance.html
 
 ```html
 <figure style="float: left; margin: 0 1rem 1rem 0; width: 300px;">
-<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/wright-smile.jpg' height="420" width="300" class="figure-img img-fluid rounded" alt="Erik smiling">
+<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/wright-smile.jpg' height="420" width="300" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Erik smiling">
 <figcaption>Using a figcaption means you have to cap the width of the figure so that it doesn't take the width of the full page.</figcaption>
 </figure>
 ```
@@ -241,7 +241,7 @@ Example: https://chtc.cs.wisc.edu/unravelling-antibiotic-resistance.html
 
 ```html
 <figure style="float: right; margin: 0 1rem 0 1rem;">
- <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/wright-lab.jpg' height="420" width="300" class="figure-img img-fluid rounded" alt="Erik in the wet lab">
+ <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/wright-lab.jpg' height="420" width="300" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Erik in the wet lab">
 </figure>
 ```
 

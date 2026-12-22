@@ -30,7 +30,7 @@ type: news
 ---
 
 
-<div class="alert alert-primary" role="alert">
+<div style="padding: 1rem; margin-bottom: 1rem; border: 1px solid #b6d4fe; border-radius: 0.25rem; color: #084298; background-color: #cfe2ff;" role="alert">
 If you need <strong>GPU</strong>, Data, or Computational resources to
 complete your science, contact the OSG facilitation
 team at <a href="mailto:help@osg-htc.org">help@osg-htc.org</a>
@@ -61,18 +61,18 @@ neutrinos](https://www.sdsc.edu/News%20Items/PR20180712_IceCube_neutrino.html)
 through the universe unscathed, traveling for billions of light years to
 Earth from some of the most extreme environments in the universe.
 
-<figure class="figure">
-<div class="container">
-    <div class="row">
-        <div class="col-md">
-            <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/numgpus.png" class="img-fluid figure-img">
+<figure style="display: inline-block; margin: 0 0 1rem;">
+<div>
+    <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+        <div style="flex: 1 1 300px;">
+            <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/numgpus.png" style="max-width: 100%; height: auto; margin-bottom: 0.5rem;">
         </div>
-        <div class="col-md">
-            <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/gpupflops.png" class="img-fluid figure-img">
+        <div style="flex: 1 1 300px;">
+            <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/gpupflops.png" style="max-width: 100%; height: auto; margin-bottom: 0.5rem;">
         </div>
     </div>
 </div>
-<figcaption class="figure-caption">Number and PFLOPS32 provided to IceCube Computing</figcaption>
+<figcaption style="font-size: 0.875em; color: #6c757d;">Number and PFLOPS32 provided to IceCube Computing</figcaption>
 </figure>
 
 The experiment – completed just prior to the opening of
@@ -107,47 +107,47 @@ kinds, with an aggregate peak of about 380 PFLOP32s (according to NVIDIA
 specifications), according to Sfiligoi.
 
 
-<figure class="figure ">
-<table class="table table-responsive">
+<figure style="display: inline-block; margin: 0 0 1rem;">
+<table style="width: 100%; margin-bottom: 1rem; border-collapse: collapse; display: block; overflow-x: auto;">
     <thead>
     <tr>
-      <td><strong>GPU Specs</strong></td>
-      <td>V100</td>
-      <td>P100</td>
-      <td>P40</td>
-      <td>P4</td>
-      <td>T4</td>
-      <td>M60</td>
-      <td>K80</td>
-      <td>K520</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;"><strong>GPU Specs</strong></td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">V100</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">P100</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">P40</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">P4</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">T4</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">M60</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">K80</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">K520</td>
     </tr>
     </thead>
     <tbody>
     <tr>
-      <td>Num GPUS</td>
-      <td>9.2k</td>
-      <td>7.2k</td>
-      <td>2.1k</td>
-      <td>0.5k</td>
-      <td>4.6k</td>
-      <td>10.1k</td>
-      <td>12.5k</td>
-      <td>5.4k</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">Num GPUS</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">9.2k</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">7.2k</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">2.1k</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">0.5k</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">4.6k</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">10.1k</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">12.5k</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">5.4k</td>
     </tr>
     <tr>
-      <td>PFLOP32s</td>
-      <td>132.2</td>
-      <td>68.1</td>
-      <td>25.2</td>
-      <td>2.5</td>
-      <td>38.6</td>
-      <td>48.8</td>
-      <td>51.6</td>
-      <td>12.4</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">PFLOP32s</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">132.2</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">68.1</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">25.2</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">2.5</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">38.6</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">48.8</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">51.6</td>
+      <td style="padding: 0.5rem; border-bottom: 1px solid #dee2e6;">12.4</td>
     </tr>
   </tbody>
 </table>
-<figcaption class="figure-caption">Absolute number of resources provided to IceCube</figcaption>
+<figcaption style="font-size: 0.875em; color: #6c757d;">Absolute number of resources provided to IceCube</figcaption>
 </figure>
 
 “For comparison, the Number 1 TOP100 HPC system, [*Summit*, (based at Oak Ridge National
@@ -191,9 +191,9 @@ challenges across astronomy and other sciences. To the extent that the
 elasticity is there, we believe that this can be applied across all of
 scientific research to get results quickly.”
 
-<figure class="figure float-left">
-<img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/byregion.png" class="img-fluid figure-img" width="525">
-<figcaption class="figure-caption">Regions used in the GPU experiment across AWS, GCP, and Azure</figcaption>
+<figure style="display: inline-block; margin: 0 0 1rem;">
+<img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/byregion.png" style="max-width: 100%; height: auto; margin-bottom: 0.5rem;" width="525">
+<figcaption style="font-size: 0.875em; color: #6c757d;">Regions used in the GPU experiment across AWS, GCP, and Azure</figcaption>
 </figure>
 
 HTCondor was used to integrate all purchased GPUs into a
