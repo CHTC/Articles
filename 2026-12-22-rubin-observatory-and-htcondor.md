@@ -22,6 +22,9 @@ image:
   path: "https://raw.githubusercontent.com/CHTC/Articles/main/images/rubin-observatory-and-htcondor/cosmos-field.jpg"
   alt: "Thousands of stars and galaxies scattered across a dark sky with faint wisps of dust"
 
+banner_src: "https://raw.githubusercontent.com/CHTC/Articles/main/images/rubin-observatory-and-htcondor/cosmos-field.jpg"
+banner_alt: "Thousands of stars and galaxies scattered across a dark sky with faint wisps of dust"
+
 excerpt: |
   Every night, from a mountaintop in Chile, the Vera C. Rubin Observatory photographs almost the entire southern sky using its LSST Camera, the largest camera ever built. The observatory, a joint project between the National Science Foundation (NSF) and the Department of Energy (DOE), scans the sky nightly, returning to the same areas again and again, building a record of how the sky changes over time.
 ---
@@ -47,7 +50,7 @@ The partnership developed over time, built on regular discussion and support. Ru
 
 A new challenge for the HTCondor team was running on infrastructure sitting on Kubernetes pods, which Rubin’s systems require. Kubernetes is a system that automatically starts, stops and manages software across a group of computers, running it in small units called pods that can be restarted or moved to another machine when needed. At SLAC, the HTCondor services that keep track of every machine in Rubin's pool and hold its queue of jobs run inside these pods, and the glideins at Rubin's sites in France and the United Kingdom connect back to them. Collaborating to solve the issues raised by this setup, the HTCondor team worked with Rubin on questions about authentication, how the services communicate with each other, and where they run. From Rubin's computing challenge, the development team learned how to make the HTCondor system easier and more efficient, demonstrating the value of translational computing.
 
-<figure style="width: 383px; max-width: 100%;">
+<figure style="float: right; margin: 0 0 1rem 1rem; width: 383px; max-width: 100%;">
 <img style="width:100%" src="https://raw.githubusercontent.com/CHTC/Articles/main/images/rubin-observatory-and-htcondor/lsst-camera.jpg" alt="The large black cylindrical LSST Camera mounted inside the telescope structure, seen from below"/>
 <figcaption>Image of the LSST Camera installation. Credits: RubinObs/NSF/DOE/NOIRLab/SLAC/AURA/T. Lange</figcaption>
 </figure>
@@ -56,7 +59,7 @@ Slater explains that Rubin has a differently shaped computing problem than other
 
 Because Rubin runs such a complex system, its team sometimes runs into scaling issues, which the HTCondor team has provided solutions to. The sequencing of jobs within Rubin's framework is so complicated that the team built its own in-house DAG-building system, which lets it describe which tasks use which input and create which output. Layers built on top of that system translate the description into a generic HTCondor DAG, which does the actual work of processing and sequencing. Slater noted that Rubin has had a lot of success getting its software translated into DAGMan and having DAGMan do the hard work.
 
-<figure style="width: 213px; max-width: 100%;">
+<figure style="float: left; margin: 0 1rem 1rem 0; width: 213px; max-width: 100%;">
 <img style="width:100%" src="https://raw.githubusercontent.com/CHTC/Articles/main/images/rubin-observatory-and-htcondor/slater-htc26.jpg" alt="Colin Slater speaking on stage beside a projected slide titled Rubin Observatory"/>
 <figcaption>Pictured: Slater presenting at HTC Week 26. Credits: Jeff Peterson</figcaption>
 </figure>
