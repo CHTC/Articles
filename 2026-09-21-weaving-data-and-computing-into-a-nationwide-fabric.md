@@ -33,7 +33,7 @@ excerpt: |
 </figure>
 
 <figure style="float: right; margin: 0 0 1rem 1rem; width: 300px;">
-<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/anthony-gitter.jpg' class="figure-img img-fluid rounded" style="max-width: 100%; height: auto;" alt="Anthony Gitter">
+<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/anthony-gitter.jpg' style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Anthony Gitter">
 <figcaption>Anthony Gitter</figcaption>
 </figure>
 
@@ -46,7 +46,7 @@ Computing-intensive science with large datasets is nothing new, but the rapid ex
 Now, Gitter is joining a team led by fellow Morgridge investigator [Brian Bockelman](https://morgridge.org/profile/brian-bockelman/) and including Morgridge's [Miron Livny](https://morgridge.org/profile/miron-livny/), [AnHai Doan](https://pages.cs.wisc.edu/~anhai/) from the University of Wisconsin–Madison Department of Computer Sciences, and [Jason Simms](https://www.swarthmore.edu/profile/jason-simms) of Swarthmore College as co-principal investigators on the recently announced project to build a nationwide Fabric for AI-Driven Science, or [FabAID](https://fabaid.io/). This summer, the National Science Foundation [granted FabAID $24.5 million](https://morgridge.org/story/nsf-announces-investment-to-shape-the-nations-future-data-backbone/) over 5 years as part of $83 million in investment in building a data-intensive, AI-capable backbone for national cyberinfrastructure.
 
 <figure style="float: left; margin: 0 1rem 1rem 0; width: 200px;">
-<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/miron-livny-2021.jpeg' height="300" width="200" class="figure-img img-fluid rounded" alt="Miron Livny">
+<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/miron-livny-2021.jpeg' height="300" width="200" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Miron Livny">
 <figcaption>Miron Livny</figcaption>
 </figure>
 
@@ -65,7 +65,7 @@ FabAID leverages the CHTC's decades-long experience connecting researchers to th
 The systems are rooted in Livny's pioneering work on distributed computing, which uses software to connect users to available computing capacity. The program, called [HTCondor](https://htcondor.org/), manages and prioritizes computing jobs, sending them wherever computing resources are available to carry them out. For example, a lab at UW–Madison might get priority on their own servers but instead of sitting dormant when not being used locally, a job entered by a researcher at Swarthmore could swoop in and run on those resources until requested by a local user.
 
 <figure style="float: right; margin: 0 0 1rem 1rem; width: 200px;">
-<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/christina-koch-square.jpg' class="figure-img img-fluid rounded" style="max-width: 100%; height: auto;" alt="Christina Koch">
+<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/christina-koch-square.jpg' style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Christina Koch">
 <figcaption>Christina Koch</figcaption>
 </figure>
 
@@ -88,7 +88,7 @@ FabAID is designed to leverage high-throughput computing methods and technologie
 "Data is the life stream of any potential for AI to deliver value to science," says Livny. "Our ability to collect and process data is really the revolution."
 
 <figure style="float: left; margin: 0 1rem 1rem 0; width: 200px;">
-<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/BrianBockelman.jpeg' height="300" width="200" class="figure-img img-fluid rounded" alt="Brian Bockelman">
+<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/BrianBockelman.jpeg' height="300" width="200" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Brian Bockelman">
 <figcaption>Brian Bockelman</figcaption>
 </figure>
 
@@ -109,7 +109,7 @@ In addition to supporting new AI models that push science forward, the FabAID te
 ## Including every institution in FabAID design
 
 <figure style="float: right; margin: 0 0 1rem 1rem; width: 200px;">
-<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/fabaid-featured/jason-simms.jpg' height="300" width="200" class="figure-img img-fluid rounded" alt="Jason Simms">
+<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/fabaid-featured/jason-simms.jpg' height="300" width="200" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Jason Simms">
 <figcaption>Jason Simms</figcaption>
 </figure>
 

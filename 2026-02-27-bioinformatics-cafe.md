@@ -24,14 +24,14 @@ excerpt: The Bioinformatics Café is a monthly, hands-on meetup hosted by the Ce
 > “If you have a problem that is data heavy, even if you have never done compute in the past, come talk to us. We want to connect with you. We want to meet you where you're at. We want to have that community. We want to have that conversation with you to know what we can do.” - [Danny Morales,](https://path-cc.io/services/facilitation.html) CHTC Research Computing Facilitator.
 
 <figure style="float: left; margin: 0 1rem 1rem 0; width: 450px;">
-<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/bioinformatics-cafe/image2.jpg' height="300" width="450" class="figure-img img-fluid rounded" alt="Danny Smiling">
+<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/bioinformatics-cafe/image2.jpg' height="300" width="450" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Danny Smiling">
 <figcaption>CHTC Facilitator Danny Morales, credits: Wisconsin Engineer Magazine</figcaption>
 </figure>
 
 When computational biologist turned CHTC research computing facilitator Danny Morales arrived at the University of Wisconsin-Madison, he noticed a lack of connection between biologists and the CHTC. “When I got here, I was like, oh, this is such an amazing place where CHTC really does want to help researchers push borders and remove those barriers. And one of the barriers that I found was that lack of community.” Morales sought to find a way to create a community space to connect students and faculty across UW-Madison’s vast number of different biology departments, spread out across various colleges, departments and affiliates.
 
 <figure style="float: left; margin: 0 1rem 1rem 0; width: 450px;">
-<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/bioinformatics-cafe/image3.jpg' height="300" width="450" class="figure-img img-fluid rounded" alt="People packed into a classroom watching a presentation on AlphaFold3">
+<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/bioinformatics-cafe/image3.jpg' height="300" width="450" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="People packed into a classroom watching a presentation on AlphaFold3">
 <figcaption><a href="https://chtc.cs.wisc.edu/events/2026/02/11/AlphaFold3-on-CHTC">Running AlphaFold3 on CHTC</a> Bioinformatics Café, credits: Danny Morales</figcaption>
 </figure>
 
@@ -42,14 +42,14 @@ Morales joined CHTC from Florida International University (FIU), where he earned
 After joining CHTC and inspired by fellow CHTC Facilitators [Tim Cartwright](https://www.cs.wisc.edu/staff/cartwright-tim-2/) and [Christina Koch’s](https://www.cs.wisc.edu/staff/koch-christina/) Campus Meetups and Cuban Coffee with other biologists at FIU, Morales pitched the idea for the Bioinformatics Café for the UW-Madison campus, and it has continued to meet on a monthly basis since then. At the Café meetings, attendees can expect to receive a mini tutorial in various topics, followed by a 1-on-1 check in with facilitation team members. Users can then participate in co-working with facilitators and fellow bioinformaticians on hand for troubleshooting, an optional show and tell, and finally peer networking with other researchers. CHTC Facilitation Team, credits: Wisconsin Engineering Magazine
 
 <figure style="float: right; margin: 0 1rem 0 1rem; width: 450px;">
- <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/bioinformatics-cafe/image1.jpg' height="300" width="450" class="figure-img img-fluid rounded" alt="Christina, Danny, Andrew and Amber, CHTC's facilitation team, standing together smiling">
+ <img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/bioinformatics-cafe/image1.jpg' height="300" width="450" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Christina, Danny, Andrew and Amber, CHTC's facilitation team, standing together smiling">
  <figcaption>CHTC Facilitation Team, credits: Wisconsin Engineering Magazine</figcaption>
 </figure>
 
 The Café is not only a space for users to troubleshoot their own research work, but also build connections with both the CHTC and other researchers who may be tackling similar challenges. Café participants range from UW Madison post graduate, graduate, and undergraduate students, to current Morgridge Institute for Research staff, all using Bioinformatics and high-throughput computing to overcome barriers in bioinformatics-based research.
 
 <figure style="float: left; margin: 0 1rem 1rem 0; width: 450px;">
-<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/bioinformatics-cafe/image3.jpg' height="300" width="450" class="figure-img img-fluid rounded" alt="Facilitation team providing one-on-one support, credits: Wisconsin Engineering Magazine">
+<img src='https://raw.githubusercontent.com/CHTC/Articles/main/images/bioinformatics-cafe/image3.jpg' height="300" width="450" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Facilitation team providing one-on-one support, credits: Wisconsin Engineering Magazine">
 <figcaption>Facilitation team providing one-on-one support, credits: Wisconsin Engineering Magazine</figcaption>
 </figure>
 
