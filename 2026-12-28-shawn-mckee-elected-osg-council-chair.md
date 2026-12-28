@@ -23,9 +23,9 @@ excerpt: |
   The OSG Council elected Shawn McKee as its new Chair by acclamation at its December 9, 2026, meeting.
 ---
 
-<figure style="float: left; margin: 0 1rem 1rem 0; width: 245px; max-width: 100%;">
+<figure style="float: right; margin: 0rem 0rem 0rem 1rem; width: 230px; max-width: 100%;">
 <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/shawn-mckee.jpg" style="width: 100%; height: auto; border-radius: 0.25rem;" alt="Portrait of Shawn McKee">
-<figcaption>OSG Council Chair Shawn McKee. Photo courtesy of Shawn McKee (Gwen McKee credit).</figcaption>
+<figcaption style="font-size: .8rem">OSG Council Chair Shawn McKee. Photo courtesy of Shawn McKee (Gwen McKee credit).</figcaption>
 </figure>
 
 The [OSG Council](https://osg-htc.org/council/) elected [Shawn McKee](https://lsa.umich.edu/physics/people/research-scientists/smckee.html) as its new Chair by acclamation at its December 9, 2026, meeting.
